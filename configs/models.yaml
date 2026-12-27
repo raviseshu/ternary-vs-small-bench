@@ -1,0 +1,21 @@
+api:
+  base_url: "https://api.openai.com/v1"
+  api_key_env: "OPENAI_API_KEY"
+  timeout_sec: 120
+
+models:
+  - name: "qwen3.5-4b-q4_k_m"
+    api_model: "gpt-4o-mini"
+    max_tokens: 512
+
+  - name: "qwen3.8-27b-ternary-6gb"
+    api_model: "gpt-4o"
+    max_tokens: 1024
+
+  - name: "qwen3.8-27b-q2_k"
+    api_model: "gpt-4o"
+    max_tokens: 1024
+
+  - name: "qwen3.8-27b-iq2_xs"
+    api_model: "gpt-4o"
+    max_tokens: 1024

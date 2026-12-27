@@ -1,0 +1,8 @@
+[
+  {"prompt":"What is 2+2? Show the steps.","category":"math","model":"qwen3.5-4b-q4_k_m"},
+  {"prompt":"Write a Python function that returns the factorial of n and explain it.","category":"python","model":"qwen3.5-4b-q4_k_m"},
+  {"prompt":"Select all rows where id > 10 from the users table; return the count.","category":"sql","model":"qwen3.5-4b-q4_k_m"},
+  {"prompt":"Recall the capital of France and the current population of Japan.","category":"recall","model":"qwen3.8-27b-ternary-6gb"},
+  {"prompt":"Write a short sci-fi paragraph about a quantum cat that observes itself.","category":"prose","model":"qwen3.8-27b-ternary-6gb"},
+  {"prompt":"Debug this snippet: def f(x):\\n    return x*2 + 1\\nFix the indentation error.","category":"coding","model":"qwen3.5-4b-q4_k_m"}
+]
